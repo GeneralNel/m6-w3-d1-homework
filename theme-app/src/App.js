@@ -1,4 +1,5 @@
 import React from 'react';
+import './App.css';
 import styled, { ThemeProvider } from 'styled-components';
 import theme from 'styled-theming';
 import { Provider as ReduxProvider } from 'react-redux';
@@ -30,7 +31,7 @@ const Container = styled.div`
 const SwitchTheme = styled.div`
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
   padding: 0 50px;
   height: 75px;
 `;
